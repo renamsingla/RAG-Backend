@@ -1,0 +1,7 @@
+RAG stands for Retrieval-Augmented Generation.
+
+It is an AI architecture where relevant documents are retrieved
+from a knowledge base and then provided to a language model
+to generate grounded and factually accurate responses.
+
+RAG helps reduce hallucination by giving the model trusted context.
